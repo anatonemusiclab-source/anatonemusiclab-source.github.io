@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Privacy Policy | AI Media Studio</title><link rel="stylesheet" href="styles.css"></head><body><header><nav aria-label="Main navigation"><a class="brand" href="index.html">AI Media Studio</a><div class="links"><a href="privacy.html" aria-current="page">Privacy policy</a><a href="terms.html">Terms of use</a></div></nav></header>
+<main><article class="document"><h1>Privacy policy</h1><p>Last updated: December 26, 2026</p><p>AI Media Studio is an independent, private Windows desktop application operated by its creator to produce original videos and manage the creator's own YouTube channels. This policy describes exactly how the application accesses, stores, shares and deletes Google user data and YouTube API data. This public website has no sign-in and no access to the desktop application.</p>
+
+<h2>1. Google and YouTube services</h2><p>The application uses YouTube API Services (the YouTube Data API and the YouTube Analytics API). By using the application's connected-channel features you agree to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. Google handles sign-in; the application never requests or stores Google passwords. Google's handling of personal data is described in the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+
+<h2>2. Data accessed and why</h2><p>Each channel is authorized separately. The application requests only these permissions:</p><ul>
+<li><strong>youtube.readonly</strong> — the channel's identifier and title, to confirm the signed-in channel before any action and to block actions on the wrong channel; the status of videos the application uploaded.</li>
+<li><strong>youtube.upload</strong> — to upload the operator's own original videos with their title, description and tags. Uploads are private by default and only happen after the operator approves the video and the target channel is verified live.</li>
+<li><strong>youtube.force-ssl</strong> — to add caption files to the operator's own uploaded videos, after approval.</li>
+<li><strong>yt-analytics.readonly</strong> — channel and video performance metrics (views, watch time, average view duration, likes, comments, shares and subscriber changes) so the operator can review results.</li></ul>
+<p>OAuth access and refresh tokens are kept to perform these permitted requests. The application does not access other channels, private messages, comments of viewers, or any data unrelated to these functions.</p>
+
+<h2>3. Storage and security</h2><ul>
+<li>OAuth tokens and client credentials are stored only on the operator's Windows computer, outside the application's project files, encrypted with Windows Data Protection (DPAPI) and accessible only to the operator's Windows account.</li>
+<li>Analytics reports are stored only on that computer, in an access-restricted folder outside the project files.</li>
+<li>The application does not upload Google user data to any cloud storage, database or server of its own.</li></ul><p>No method of storage is perfectly secure, but credentials are never placed in public repositories, logs or this website.</p>
+
+<h2>4. Sharing</h2><p>Google user data is not sold, not used for advertising, not used to train AI models, and not shared with third parties. Specifically:</p><ul>
+<li><strong>AI tools.</strong> The application uses AI services (for example Anthropic's Claude) to help write scripts and translations from public, non-Google information. YouTube API data — analytics, tokens and channel data — is not sent to these services; the folders holding it are excluded from the AI tools' access.</li>
+<li><strong>Remote status commands.</strong> The operator can check the application's status remotely through TRIGGERcmd and ChatGPT. These outputs contain only operational information (job status, approval counts, quality-check results, the date of the latest analytics report). They contain no analytics metrics, no video identifiers and only shortened, non-identifying channel references.</li></ul>
+
+<h2>5. Retention</h2><ul>
+<li>Analytics reports are deleted automatically 30 days after they are created.</li>
+<li>Operational logs contain no analytics metrics and are deleted after 30 days.</li>
+<li>Token backups are deleted after at most 60 days.</li>
+<li>Tokens are kept until the channel is disconnected or access is revoked.</li></ul>
+
+<h2>6. Revocation and deletion</h2><ul>
+<li><strong>In the application:</strong> disconnecting a channel revokes the application's access at Google and immediately deletes every stored copy of that channel's tokens (including backups) and its analytics reports.</li>
+<li><strong>From your Google account:</strong> you can revoke access at <a href="https://myaccount.google.com/permissions">Google account permissions</a>. The application detects the revoked authorization the next time it contacts Google and deletes the channel's tokens and reports, at the latest within 30 days.</li>
+<li><strong>By request:</strong> deletion requests sent to the contact address below are completed within 7 days.</li></ul><p>Revoking access does not delete videos already published on a YouTube channel; those are managed in YouTube.</p>
+
+<h2>7. Website</h2><p>This static website has no sign-in form, advertising or analytics trackers. It is hosted on GitHub Pages; GitHub may process technical information such as visitor IP addresses for security, as described in the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub privacy statement</a>.</p>
+
+<h2>8. Changes and contact</h2><p>If the way Google user data is accessed or used changes, this policy is updated before the change and renewed consent is requested where required. Questions, complaints and deletion requests: <a href="mailto:anatonemusiclab@gmail.com">anatonemusiclab@gmail.com</a>.</p>
+<p><a href="index.html">Return to home</a> · <a href="terms.html">Terms of use</a></p></article></main><footer>AI Media Studio · <a href="index.html">Home</a> · <a href="terms.html">Terms of use</a></footer></body></html>
