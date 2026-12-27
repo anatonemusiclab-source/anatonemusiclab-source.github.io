@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'sha256-QA2pv58jwhNHBM2qKk597tNTZYP5asBMBWwz3a9lGro='; img-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>Instagram authorization | AI Media Studio</title><link rel="stylesheet" href="styles.css"></head>
+<body><header><nav aria-label="Main navigation"><a class="brand" href="index.html">AI Media Studio</a><div class="links"><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of use</a></div></nav></header>
+<main><article class="document">
+<h1>Instagram authorization</h1>
+<p>This page only displays the one-time authorization result returned by Instagram so the operator can paste it into the AI Media Studio desktop application. Nothing is sent anywhere and nothing is stored: the page makes no network requests, and the code is removed from the address bar and browser history as soon as it is shown.</p>
+<p id="err" class="err"></p>
+<p><strong>Paste this command on the operator's computer</strong> (valid once, within one hour; the state is valid for 15 minutes):</p>
+<pre id="cmd" class="codebox">—</pre>
+<p>If you did not start this authorization from AI Media Studio, close this page.</p>
+<p><a href="privacy.html">Privacy policy</a> · <a href="data-deletion.html">Data deletion</a> · <a href="index.html">Home</a></p>
+</article></main>
+<footer>AI Media Studio · not affiliated with, endorsed by or sponsored by Instagram, Meta, YouTube or Google.</footer>
+<script>(function(){var q=new URLSearchParams(location.search);history.replaceState(null,'',location.pathname);var c=(q.get('code')||'').replace(/#_$/,'').replace(/[^A-Za-z0-9_#.-]/g,'');var s=(q.get('state')||'').replace(/[^A-Za-z0-9_.-]/g,'');var e=q.get('error');if(e){document.getElementById('err').textContent='Authorization was not granted: '+(q.get('error_description')||e).slice(0,200);}if(c&&s){document.getElementById('cmd').textContent='node tools/instagram.mjs exchange "'+c+'" "'+s+'"';}})();</script>
+</body></html>
